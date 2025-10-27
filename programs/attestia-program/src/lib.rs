@@ -9,7 +9,7 @@ pub mod utils;
 
 use contexts::*;
 
-declare_id!("7Jsytw6KrxrpVxJ4iwy6JWN3oxaijWtCEqjqzi3oFRdy");
+declare_id!("8fv3NFd6jaC8WCceZXj9TsKgz5hHLhjkTAWE96gAsRh3");
 
 #[program]
 pub mod attestia_program {
